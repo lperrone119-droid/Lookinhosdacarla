@@ -1,0 +1,26 @@
+
+.produtos {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+
+.produto {
+  background: #fff;
+  padding: 10px;
+  text-align: center;
+}
+<style>
+body {
+  background-color: pink;
+}
+</style>
+<style>
+a {
+  color: white;
+  background-color: purple;
+  padding: 5px 10px;
+  text-decoration: none;
+  border-radius: 5px;
+}
+</style>
